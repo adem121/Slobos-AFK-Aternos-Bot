@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "DZ_SMPcraft.aternos.me",
+    "port": 34544,
     "version": "",
     "try-creative": false
   },
